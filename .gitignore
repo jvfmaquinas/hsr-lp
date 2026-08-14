@@ -1,0 +1,16 @@
+# Internal planning docs — not part of the deployed site
+PRODUCT.md
+design system.txt
+website content.txt
+
+# Old draft export, not linked from any live page
+hsr-artifact.html
+
+# Unused reference image
+LP inspiration.webp
+
+# Packaged zip, not needed once this is a git repo
+hsr-site-deploy.zip
+
+# Claude Code project state
+.claude/
